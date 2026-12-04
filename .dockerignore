@@ -1,0 +1,14 @@
+.venv/
+venv/
+.git/
+.github/
+.gitignore
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.ipynb
+.env
+.env.*
+.streamlit/secrets.toml
+README.md
+image.png
